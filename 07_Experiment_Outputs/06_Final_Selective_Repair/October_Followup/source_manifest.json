@@ -1,0 +1,14 @@
+{
+  "provider": "City of Toronto",
+  "dataset": "Permanent Bicycle Counters",
+  "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/ff7e7369-cbba-4545-9e26-e5a5ef6a123c/resource/941dcb08-fe16-4bd5-8803-8eba5c345c26/download/cycling_permanent_counts_15min_2026_2027.csv",
+  "resource_modified": "2026-11-17",
+  "full_csv_bytes": 34015932,
+  "full_csv_sha256": "a2bb21d795a349108118a1c93e5ea344b560591786447d980b0aeeec6143d52c",
+  "frozen_old_csv_sha256": "f67491cc0539fc598f205577d26913497dd6732e1e7d7b3982da2539931ac41d",
+  "extract_sha256": "9fa989634de895e345a94fa4d3c35d823750757686312d4e49bdc3d2661ec219",
+  "selected_rows": 5952,
+  "transformation": "Select IDs 3 and 18, October 2026. Retain original ID, timestamp and count; sort by ID and timestamp.",
+  "license": "Open Government Licence \u2013 Toronto",
+  "terms": "https://open.toronto.ca/open-data-licence/"
+}
