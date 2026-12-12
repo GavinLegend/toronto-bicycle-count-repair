@@ -1,4 +1,0 @@
-policy,assessed_slots,overcount_slots,edited_slots,edited_overcount_slots,edited_reference_matching_slots,overcount_slots_improved,sum_absolute_error,mean_daily_sum_absolute_error
-keep_observed,1488,19,0,0,0,0,33.0,1.064516129032258
-replace_adjusted_flags,1488,19,36,0,36,0,5847.598439298021,188.632207719291
-replace_when_both_agree,1488,19,22,0,22,0,3512.620693717558,113.3103449586309

@@ -1,0 +1,60 @@
+location_dir_id,location_name,direction
+1,"Bloor St E, west of Castle Frank Rd (retired)",Eastbound
+2,"Bloor St E, west of Castle Frank Rd (retired)",Westbound
+3,"Bloor St W, west of Oakmount Rd",Eastbound
+4,"Bloor St W, west of Oakmount Rd",Westbound
+5,"Bloor St W, west of Huron St",Eastbound
+6,"Bloor St W, west of Huron St",Westbound
+7,"Bloor St W, west of Huron St (retired)",Westbound
+8,"Bloor St W, east of Palmerston Blvd",Eastbound
+9,"Bloor St W, east of Palmerston Blvd",Westbound
+10,"Bloor St W, east of Palmerston Blvd (retired)",Eastbound
+11,"Bloor St W, east of Palmerston Blvd (retired)",Westbound
+12,"Bloor St W, east of Old Mill Trl",Eastbound
+13,"Bloor St W, east of Old Mill Trl",Westbound
+14,"Keele St, south of Sheppard Ave W (multi-use path)",Northbound
+15,"Keele St, south of Sheppard Ave W (multi-use path)",Southbound
+16,"Sheppard Ave W, west of Sentinel Rd (multi-use path)",Eastbound
+17,"Sheppard Ave W, west of Sentinel Rd (multi-use path)",Westbound
+18,"Sherbourne St, north of Gerrard St",Northbound
+19,"Sherbourne St, north of Gerrard St",Southbound
+20,"Sherbourne St, north of Gerrard St (retired)",Northbound
+21,"Sherbourne St, north of Gerrard St (retired)",Southbound
+22,"Sherbourne St, north of Wellesley St E",Northbound
+23,"Sherbourne St, north of Wellesley St E",Southbound
+24,"Sherbourne St, north of Wellesley St E (retired)",Northbound
+25,"Sherbourne St, north of Wellesley St E (retired)",Southbound
+26,"Yonge St, north of Bloor St",Northbound
+27,"Yonge St, north of Bloor St",Southbound
+28,"Yonge St, north of Davenport Rd",Northbound
+29,"Yonge St, north of Davenport Rd",Southbound
+30,"Yonge St, north of Macpherson Ave",Northbound
+31,"Yonge St, north of Macpherson Ave",Southbound
+32,"Yonge St, north of St Clair Ave",Northbound
+33,"Yonge St, north of St Clair Ave",Southbound
+34,"Yonge St, south of Davisville Ave",Northbound
+35,"Yonge St, south of Davisville Ave",Southbound
+36,"Keele St, north of Four Winds Dr (multi-use path)",Northbound
+37,"Keele St, north of Four Winds Dr (multi-use path)",Southbound
+38,"Murray Ross Pkwy, north of Shoreham Dr (multi-use path)",Northbound
+39,"Murray Ross Pkwy, north of Shoreham Dr (multi-use path)",Southbound
+603,"Millwood Rd, north of Pape Ave/Donlands Ave",Northbound
+604,"Millwood Rd, north of Pape Ave/Donlands Ave",Southbound
+746,"Bloor St E, west of Castle Frank Rd",Eastbound
+747,"Bloor St E, west of Castle Frank Rd",Westbound
+1004,"Adelaide St W, east of Maud St",Eastbound
+1020,"Chesswood Dr, north of Vanley Cres",Northbound
+1021,"Chesswood Dr, north of Vanley Cres",Southbound
+1022,"Dundas St E, west of Jones Ave",Eastbound
+1023,"Dundas St E, west of Jones Ave",Westbound
+1028,"Lake Shore Blvd W, east of First St (two-way cycle track)",Eastbound
+1029,"Lake Shore Blvd W, east of First St (two-way cycle track)",Westbound
+1034,"Queens Quay W, east of Stadium Rd",Eastbound
+1035,"Queens Quay W, east of Stadium Rd",Westbound
+1036,"Queens Quay W, west of Lower Simcoe St (two-way cycle track)",Eastbound
+1037,"Queens Quay W, west of Lower Simcoe St (two-way cycle track)",Westbound
+1038,"Richmond St W, west of Simcoe St",Westbound
+1039,"Sheppard Ave E, east of Willowdale Ave",Eastbound
+1040,"Sheppard Ave E, east of Willowdale Ave",Westbound
+1051,"Steeles Ave E, east of Midland Ave",Eastbound
+1052,"Steeles Ave E, east of Midland Ave",Westbound
